@@ -1,0 +1,6 @@
+{
+  "name": "ChatGPT History Analyst",
+  "description": "A sophisticated AI-powered tool that analyzes your exported ChatGPT chat history (chat.html) to reveal patterns, summarize projects, and help you find lost insights across thousands of conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
